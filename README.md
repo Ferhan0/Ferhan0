@@ -1,22 +1,23 @@
 # Hi, I'm Ferhan 👋
 
-Backend engineer (Go) | Computer Engineering graduate, Mersin University (2026)
+Backend developer (Go) | Computer Engineering graduate, Mersin University (2026)
 
 I build REST APIs and backend systems with Go, Gin, GORM and PostgreSQL, and ship them with Docker. I recently interned at a cybersecurity and IoT software company, working on backend services.
 
 ## Tech
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,postgres,docker,git,vscode,react" />
+  <img src="https://skillicons.dev/icons?i=go,postgres,docker,git" />
 </p>
 
 ## Projects
 
-- [tracker-api](https://github.com/Ferhan0/tracker-api): Go REST API with JWT auth, PostgreSQL and Docker Compose (in progress)
+- [applytrack](https://github.com/Ferhan0/applytrack): Job application tracker API in Go with `net/http` and PostgreSQL (in progress)
+- [tracker-api](https://github.com/Ferhan0/tracker-api): Go REST API with Gin, JWT auth, PostgreSQL and Docker Compose (in progress)
 
 ## Looking for
 
-Remote backend roles
+Remote junior backend roles (Go)
 
 ## Contact
 
